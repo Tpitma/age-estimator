@@ -20,6 +20,8 @@ Held-out test set (10% of UTKFace, never seen during training):
 ![predicted vs true](results/pred_vs_true.png)
 ![error by age group](results/mae_by_age_group.png)
 
+Trained for 12 epochs on a laptop CPU (~2 hours).
+
 ## How it works
 
 ```
@@ -81,7 +83,7 @@ Training needs a GPU to be quick. Without one, use Google Colab (free):
 Runtime > Change runtime type > T4 GPU, then
 
 ```python
-!git clone https://github.com/<you>/age-estimator.git
+!git clone https://github.com/<Tpitma>/age-estimator.git
 %cd age-estimator
 !pip install -q -r requirements.txt
 # upload/unzip UTKFace into data/UTKFace, then:
